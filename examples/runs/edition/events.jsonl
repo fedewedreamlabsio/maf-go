@@ -1,0 +1,9 @@
+{"run_id":"edition","ts":"2026-12-21T10:34:24.186234Z","type":"run_started","payload":{"input":"Save field notes under edition, then read the value back."}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.186592Z","type":"model_called","payload":{"message_count":1,"step":1}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.18955Z","type":"tool_called","payload":{"call_id":"call_1","input":{"key":"edition","operation":"set","value":"field notes"},"tool_name":"kv"}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.189601Z","type":"tool_result","payload":{"call_id":"call_1","input":{"key":"edition","operation":"set","value":"field notes"},"output":{"key":"edition","ok":true,"operation":"set"},"status":"success","tool_name":"kv"}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.189623Z","type":"model_called","payload":{"message_count":2,"step":2}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.190434Z","type":"tool_called","payload":{"call_id":"call_2","input":{"key":"edition","operation":"get"},"tool_name":"kv"}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.190483Z","type":"tool_result","payload":{"call_id":"call_2","input":{"key":"edition","operation":"get"},"output":{"found":true,"key":"edition","operation":"get","value":"field notes"},"status":"success","tool_name":"kv"}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.190504Z","type":"model_called","payload":{"message_count":3,"step":3}}
+{"run_id":"edition","ts":"2026-12-21T10:34:24.190944Z","type":"run_finished","payload":{"final_output":"The saved edition is field notes.","status":"success","step":3,"tokens_used":6}}

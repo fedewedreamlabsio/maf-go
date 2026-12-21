@@ -1,0 +1,19 @@
+{
+  "run_id": "edition",
+  "artifact_dir": "runs/edition",
+  "adapter": {
+    "provider": "openai_responses",
+    "model": "scripted",
+    "base_url": "http://127.0.0.1:59888/v1"
+  },
+  "runtime_controls": {
+    "tool_allowlist": [
+      "kv"
+    ],
+    "budgets": {}
+  },
+  "terminal": {
+    "event_type": "run_finished",
+    "status": "success"
+  }
+}
